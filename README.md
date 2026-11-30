@@ -1,5 +1,39 @@
 # CCH新闻调查
 <!--
+01/31/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01312027.md)  
+01/30/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01302027.md)  
+01/29/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01292027.md)  
+01/28/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01282027.md)  
+01/27/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01272027.md)  
+01/26/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01262027.md)  
+01/25/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01252027.md)  
+01/24/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01242027.md)  
+01/23/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01232027.md)  
+01/22/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01222027.md)  
+01/21/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01212027.md)  
+
+01/20/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01202027.md)  
+01/19/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01192027.md)  
+01/18/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01182027.md)  
+01/17/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01172027.md)  
+01/16/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01162027.md)  
+01/15/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01152027.md)  
+01/14/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01142027.md)  
+01/13/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01132027.md)  
+01/12/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01122027.md)  
+01/11/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01112027.md)  
+
+01/10/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01102027.md)  
+01/09/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01092027.md)  
+01/08/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01082027.md)  
+01/07/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01072027.md)  
+01/06/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01062027.md)  
+01/05/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01052027.md)  
+01/04/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01042027.md)  
+01/03/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01032027.md)  
+01/02/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01022027.md)  
+01/01/2027 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/01012027.md)  
+
 12/31/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12312026.md)  
 12/30/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12302026.md)  
 12/29/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12292026.md)  
@@ -33,10 +67,9 @@
 12/03/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12032026.md)  
 12/02/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12022026.md)  
 12/01/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12012026.md)  
-
-11/30/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11302026.md)  
 -->
 
+11/30/2026 [黄仁勋国会听证成AI交易变数](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11302026.md)  
 11/29/2026 [麦考尔批特朗普干预Nvidia](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11292026.md)  
 11/28/2026 [OpenAI诉Apple窃取商业机密](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11282026.md)  
 11/27/2026 [Nvidia暂停出货东南亚四国](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11272026.md)  
