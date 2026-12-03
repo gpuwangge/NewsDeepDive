@@ -65,9 +65,9 @@
 12/05/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12052026.md)  
 12/04/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12042026.md)  
 12/03/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12032026.md)  
-12/02/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12022026.md)  
 -->
 
+12/02/2026 [Google发布Gemini 4 Live](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12022026.md)  
 12/01/2026 [黄仁勋向国会作闭门陈述](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12012026.md)  
 11/30/2026 [黄仁勋国会听证成AI交易变数](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11302026.md)  
 11/29/2026 [麦考尔批特朗普干预Nvidia](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/11292026.md)  
