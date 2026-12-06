@@ -62,9 +62,9 @@
 12/08/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12082026.md)  
 12/07/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12072026.md)  
 12/06/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12062026.md)  
-12/05/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12052026.md)  
 -->
 
+12/05/2026 [OpenAI/Anthropic发现数据保护系统弱点](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12052026.md)  
 12/04/2026 [Google 发布开源医疗模型 MedGemma 2](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12042026.md)  
 12/03/2026 [MiniMax M4发布MoE](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12032026.md)  
 12/02/2026 [Google发布Gemini 4 Live](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12022026.md)  
