@@ -60,7 +60,7 @@
 12/10/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12102026.md)  
 12/09/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12092026.md)  
 12/08/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12082026.md)  
-12/07/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12072026.md)  
+12/07/2026 [Anthropic、OpenAI 用 AI 攻击密码学：该鼓励还是该担心](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12072026.md)  
 -->
 
 12/06/2026 [Broadcom/Marvell：五年定制ASIC该押谁](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12062026.md)  
