@@ -56,10 +56,9 @@
 12/13/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12132026.md)  
 12/12/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12122026.md)  
 12/11/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12112026.md)  
-
-12/10/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12102026.md)  
 -->
 
+12/10/2026 [Nscale暂停Monarch数据中心](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12102026.md)  
 12/09/2026 [Google推出Gemini agent](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12092026.md)  
 12/08/2026 [Alibaba发布HappyWan](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12082026.md)  
 12/07/2026 [GitHub发布Copilot Fusion](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12072026.md)  
