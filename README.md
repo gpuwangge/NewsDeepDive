@@ -50,9 +50,9 @@
 12/19/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12192026.md)  
 12/18/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12182026.md)  
 12/17/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12172026.md)  
-12/16/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12162026.md)  
 -->
 
+12/16/2026 [OpenAI推出Skydive](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12162026.md)  
 12/15/2026 [Google发布Lyria 4](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12152026.md)  
 12/14/2026 [Google推出Gemini Agent](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12142026.md)  
 12/13/2026 [Google发布Nano Banana 3](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12132026.md)  
