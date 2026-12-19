@@ -48,9 +48,9 @@
 
 12/20/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12202026.md)  
 12/19/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12192026.md)  
-12/18/2026 [](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12182026.md)  
 -->
 
+12/18/2026 [Google发布Gemini Helium](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12182026.md)  
 12/17/2026 [Google发布Gemini Live 1与Duplex 1](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12172026.md)  
 12/16/2026 [OpenAI推出Skydive](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12162026.md)  
 12/15/2026 [Google发布Lyria 4](https://github.com/gpuwangge/NewsDeepDive/blob/main/CCHNewsInvestigation/12152026.md)  
